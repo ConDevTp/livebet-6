@@ -1,0 +1,23 @@
+<svg width="59" height="59" viewBox="0 0 59 59" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-11.5321" y="-12.2899" width="82.5173" height="83.3959"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(6.14px);clip-path:url(#bgblur_0_1958_2018_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="12.2899" x="1.00781" y="0.25" width="57.4382" height="58.3161" rx="12.9178" fill="url(#paint0_linear_1958_2018)" fill-opacity="0.2" stroke="url(#paint1_linear_1958_2018)" stroke-width="0.5"/>
+<ellipse cx="46.2421" cy="13.8901" rx="0.390832" ry="0.767449" transform="rotate(-36.8948 46.2421 13.8901)" fill="white"/>
+<ellipse opacity="0.5" cx="38.121" cy="9.90868" rx="0.195416" ry="0.383725" transform="rotate(-36.8948 38.121 9.90868)" fill="white"/>
+<ellipse opacity="0.5" cx="44.0624" cy="23.683" rx="0.195416" ry="0.383725" transform="rotate(-36.8948 44.0624 23.683)" fill="white"/>
+<ellipse opacity="0.5" cx="42.5663" cy="17.1299" rx="0.195416" ry="0.383725" transform="rotate(-36.8948 42.5663 17.1299)" fill="white"/>
+<ellipse opacity="0.5" cx="57.1757" cy="15.7591" rx="0.195416" ry="0.383725" transform="rotate(-36.8948 57.1757 15.7591)" fill="white"/>
+<ellipse opacity="0.5" cx="49.0468" cy="21.8598" rx="0.195416" ry="0.383725" transform="rotate(-36.8948 49.0468 21.8598)" fill="white"/>
+<ellipse opacity="0.5" cx="44.7031" cy="3.0504" rx="0.195416" ry="0.383725" transform="rotate(-36.8948 44.7031 3.0504)" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M29.3446 40.6938C35.6079 40.6938 40.6853 35.6164 40.6853 29.3531C40.6853 23.0898 35.6079 18.0125 29.3446 18.0125C23.0813 18.0125 18.0039 23.0898 18.0039 29.3531C18.0039 35.6164 23.0813 40.6938 29.3446 40.6938Z" fill="#D56AFF"/>
+<path d="M24.8047 30.3253L27.5265 32.7554L33.8772 27.0851" stroke="black" stroke-width="2.35537" stroke-linecap="round"/>
+<defs>
+<clipPath id="bgblur_0_1958_2018_clip_path" transform="translate(11.5321 12.2899)"><rect x="1.00781" y="0.25" width="57.4382" height="58.3161" rx="12.9178"/>
+</clipPath><linearGradient id="paint0_linear_1958_2018" x1="29.7269" y1="0" x2="29.7269" y2="58.8161" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.4"/>
+<stop offset="1" stop-color="white" stop-opacity="0.1"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1958_2018" x1="58.696" y1="7.02282" x2="0.757814" y2="58.8161" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>
